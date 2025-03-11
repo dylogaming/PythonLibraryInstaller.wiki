@@ -1,5 +1,3 @@
-## Main Features
-
 This asset allows you to easily **install/uninstall Python libraries** in your Unreal Engine project and execute scripts utilizing those libraries.
 
 ---
